@@ -1,5 +1,3 @@
-# PowerShell Editor Services Hack Week - December 2015
-
 ## Ways to Contribute
 
 
