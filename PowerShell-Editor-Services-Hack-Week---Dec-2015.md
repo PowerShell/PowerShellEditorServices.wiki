@@ -1,6 +1,35 @@
+*See the [original announcement on PowerShell.org](http://powershell.org/wp/2015/12/03/powershell-editor-services-hack-week-dec-6-13/)*
+
+**On Sunday, December 6th at 11AM-12PM PST (7-8PM GMT)** I’ll host a [Crowdcast event](https://www.crowdcast.io/e/pseditorhackweek1215) to give an overview of PowerShell Editor Services, the PowerShell extension for VS Code, and other general ideas for contributions that people can make.  Participants can join to ask questions and discuss potential ideas so that we can get the ball rolling.
+
+Join the conversation in the **#editors** channel of the **[PowerShell Slack Community](http://slack.poshcode.org/)**
+
 ## Ways to Contribute
 
+**Improve PowerShell Editor Services**
 
+- Write and review documentation for the .NET and JSON APIs
+- Help provide good PowerShell script examples for validating language intelligence features
+- Add language features support for files in a PowerShell module project ([issue #11](https://github.com/PowerShell/PowerShellEditorServices/issues/11))
+- Add language feature support for PowerShell classes ([issue #14](https://github.com/PowerShell/PowerShellEditorServices/issues/14))
+- Check out the [help wanted issue label](https://github.com/PowerShell/PowerShellEditorServices/labels/help-wanted) for more ideas!
+
+**Improve the PowerShell extension for Visual Studio Code**
+
+- Create new VS Code "command" features which provide helpful functionality for PowerShell
+- File bugs for cool features you’d like to see or examples of things that don’t work well yet
+- Help improve syntax highlighting for PowerShell code (issues [#26](https://github.com/PowerShell/vscode-powershell/issues/26) and [#52](https://github.com/PowerShell/PowerShellEditorServices/issues/52))
+- Add features or fix bugs with the [help wanted issue label](https://github.com/PowerShell/vscode-powershell/labels/help-wanted)
+
+**Add new editor integrations for PowerShell Editor Services**
+
+- [Sublime Text](https://github.com/SublimeText/PowerShell)
+- [Atom](https://github.com/jugglingnutcase/language-powershell)
+- [Emacs](https://github.com/jschaf/powershell.el)
+- [Vim](https://github.com/PProvost/vim-ps1)
+- ... any other editor you’re interested in!
+
+**Use any of these projects during the hack week and provide feedback!**
 
 ## Participants
 
