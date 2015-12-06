@@ -40,4 +40,5 @@ Name | Projects
 David Wilson [@daviwil](http://twitter.com/daviwil) | PoshTools integration, Sublime Text integration, general assistance
 Bryan Winstead | VS Code improvements/*Available to Help*
 [Joel Bennett](https://github.com/Jaykul/) [@Jaykul](https://twitter.com/jaykul) | Sublime Text integration
+[sqlchow](https://github.com/sqlchow) [@sqlchow](https://twitter.com/sqlchow) | Available to help
 
