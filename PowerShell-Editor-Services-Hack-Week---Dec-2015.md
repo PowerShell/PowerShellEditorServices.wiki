@@ -37,7 +37,7 @@ If you plan to participate, please add your name, optional Twitter details, and 
 
 Name | Projects
 --- | ---
-David Wilson [@daviwil](http://twitter.com/daviwil) | PoshTools integration, Sublime Text integration, general assistance
+David Wilson [@daviwil](http://twitter.com/daviwil) | Atom integration, Sublime Text integration, PoshTools integration,  general assistance
 Bryan Winstead | VS Code improvements/*Available to Help*
 [Joel Bennett](https://github.com/Jaykul/) [@Jaykul](https://twitter.com/jaykul) | Sublime Text integration
 [Hemanth](https://github.com/sqlchow) [@sqlchow](https://twitter.com/sqlchow) | Available to help
