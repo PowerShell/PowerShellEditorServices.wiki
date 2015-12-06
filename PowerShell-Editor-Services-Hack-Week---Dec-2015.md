@@ -31,6 +31,19 @@ Join the conversation in the **#editors** channel of the **[PowerShell Slack Com
 
 **Use any of these projects during the hack week and provide feedback!**
 
+## Projects
+
+### Atom integration
+
+I've forked the language-powershell extension for Atom to add the basic wiring to
+PowerShell Editor Services, check out that repository here:
+
+https://github.com/daviwil/language-powershell
+
+The goal is to get basic message protocol working well enough to manage opened files
+and implement go to definition support for symbols.  Once that is working everything
+else should be easier to enable over time.  
+
 ## Participants
 
 If you plan to participate, please add your name, optional Twitter details, and the list of projects you're interested in helping with.  If you don't yet know what you'd like to work on, put *Available to help* in the Projects column!
