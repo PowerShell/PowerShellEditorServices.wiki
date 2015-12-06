@@ -41,4 +41,5 @@ David Wilson [@daviwil](http://twitter.com/daviwil) | PoshTools integration, Sub
 Bryan Winstead | VS Code improvements/*Available to Help*
 [Joel Bennett](https://github.com/Jaykul/) [@Jaykul](https://twitter.com/jaykul) | Sublime Text integration
 [Hemanth](https://github.com/sqlchow) [@sqlchow](https://twitter.com/sqlchow) | Available to help
+[Doug Finke](https://github.com/dfinke) [@dfinke](https://twitter.com/dfinke) [blog]() | Available to help. Added PowerShell Online Help, working on Expand Alias and integration with PowerShell Gallery. 
 
