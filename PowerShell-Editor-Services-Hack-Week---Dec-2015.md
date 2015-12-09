@@ -55,6 +55,6 @@ Bryan Winstead | VS Code improvements/*Available to Help*
 [Joel Bennett](https://github.com/Jaykul/) [@Jaykul](https://twitter.com/jaykul) | Sublime Text integration
 [Hemanth](https://github.com/sqlchow) [@sqlchow](https://twitter.com/sqlchow) | Available to help
 [Doug Finke](https://github.com/dfinke) [@dfinke](https://twitter.com/dfinke) [blog]() | Available to help. Added PowerShell Online Help, working on Expand Alias and integration with PowerShell Gallery. 
-[Keith Hill](https://github.com/rkeithhill) [@r_keith_hill](https://twitter.com/r_keith_hill) [blog](http://rkeithhill.wordpress.com) | Working features and bugs in the display of variables during debug in VS Code.
+[Keith Hill](https://github.com/rkeithhill) [@r_keith_hill](https://twitter.com/r_keith_hill) [blog](http://rkeithhill.wordpress.com) | Working on features and bugs in the display of variables during debug in VS Code.
 [Adam Driscoll](https://github.com/adamdriscoll) [@adamdriscoll](https://twitter.com/adamdriscoll) [blog](http://csharpening.net) | PoshTools Integration. HTTP Host Process\Web Editor, Available to help. 
 
