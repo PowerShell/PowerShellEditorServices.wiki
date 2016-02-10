@@ -1,5 +1,3 @@
-# Development Roadmap
-
 Here's a rough roadmap for how we intend to reach stable version 1.0 in the second half of 2016:
 
 ## 0.5.0
