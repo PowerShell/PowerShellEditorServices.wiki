@@ -7,16 +7,19 @@ Here's a rough roadmap for how we intend to reach stable version 1.0 in the seco
 - Make strategic improvements to facilitate adoption in the PowerShell ISE Preview
 - Introduce basic profile loading support to enable user settings
 - Migration to new 'dotnet' project format to enable running PowerShell Editor Services host on Nano Server via CoreCLR (could slip to 0.6.0)
+- Start early stages of complete documentation strategy
 - Continue improving existing features
 
 ## 0.6.0
 
 - Polish new extensibility model based on learnings from initial integration into PowerShell ISE Preview
 - Add more features to reach further parity with existing PowerShell ISE PSHost implementation
+- Add rough documentation for the use of all features to get user feedback and establish good documentation practices for future feature additions
 
 ## 0.7.0
 
 - Start work on remote runspace support to enable use of `Enter-PSSession`
+- Continue fleshing out documentation, potentially with documentation website generation
 
 ## [More future releases]
 
